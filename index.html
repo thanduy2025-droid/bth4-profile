@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân - BTH4 B1</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 820px;
+      margin: 24px auto;
+      padding: 0 16px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    header { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    img { width: 120px; height: 120px; object-fit: cover; border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+    th { background: #f1f5f9; }
+    form { display: grid; gap: 10px; max-width: 480px; }
+    input, textarea, button { padding: 10px; font: inherit; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="avatar.jpg" alt="Ảnh đại diện cá nhân">
+    <div>
+      <h1>Nguyễn Thành Duy</h1>
+      <p>Sinh viên năm thứ nhất ngành Công nghệ thông tin – Trường Đại học Giao thông Vận tải.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Kỹ năng đang học</h2>
+    <ul>
+      <li>Lập trình C / C++ và tư duy thuật toán</li>
+      <li>HTML5, CSS3 cơ bản và Git/GitHub</li>
+      <li>Mạng máy tính cơ bản</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Thông tin học tập</h2>
+    <table>
+      <thead>
+        <tr><th>Học phần</th><th>Trạng thái</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nhập môn ngành CNTT</td><td>Đang thực hiện BTH4</td></tr>
+        <tr><td>Mạng máy tính</td><td>Nền tảng</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Liên kết</h2>
+    <p>Xem kho mã nguồn tại <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>.</p>
+  </section>
+
+  <section>
+    <h2>Liên hệ</h2>
+    <form onsubmit="alert('Đã ghi nhận lời nhắn thử nghiệm.'); return false;">
+      <label for="email">Email</label>
+      <input id="email" type="email" required placeholder="ban@example.com">
+      <label for="msg">Lời nhắn</label>
+      <textarea id="msg" rows="3" required placeholder="Nhập nội dung..."></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+</body>
+</html>
